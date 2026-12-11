@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Game/Scenes/MainMenu.unity
+    guid: 403e3821aa8e52849a8726e26edf57a9
+  - enabled: 1
+    path: Assets/Game/Scenes/Level01_Dungeon.unity
+    guid: 28bc8d56e471dec42ad683207d138f6b
+  - enabled: 1
+    path: Assets/Game/Scenes/Level02_Courtyard.unity
+    guid: 5d96bd0070ccbc84c8a95c9a274976d2
+  - enabled: 1
+    path: Assets/Game/Scenes/Level03_Tower.unity
+    guid: 5cc013292197fe8418ae0d71d6fef1e9
+  - enabled: 1
+    path: Assets/Game/Scenes/EndScreen.unity
+    guid: 284a6f5d8c93f134792924fa43fbb194
+  m_configObjects: {}
+  m_UseUCBPForAssetBundles: 0

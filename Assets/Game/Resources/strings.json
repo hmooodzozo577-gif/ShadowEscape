@@ -1,0 +1,589 @@
+{
+ "note": "All Arabic strings are drafts and need native review. Round 7: every line has arTrust (high, medium, low), arAlt (a second wording to choose from), and the ten least trusted lines carry distrustRank 1 to 10. isNew marks the 11 strings added for the build. arChangedInRound7 shows the old text where I changed it.",
+ "rtl": {
+  "mirrorPanels": true,
+  "mirrorHearts": true,
+  "numerals": "Western digits 0-9 everywhere, including in Arabic strings; the percent sign is the Latin %. DECIDED in Round 7, see ARABIC_REVIEW.md for why.",
+  "percentSign": "%",
+  "bidiNote": "Latin key names (A, D, Shift, Space, F, E, Esc, Enter) inside Arabic text are left-to-right runs; if your text component does not isolate them, put U+200E (LRM) around them. The coin counter already starts with U+200E.",
+  "font": "Noto Naskh Arabic (UI) and Amiri (titles), OFL, in Round6/06_Text/fonts/"
+ },
+ "strings": [
+  {
+   "key": "title.game",
+   "en": "Shadow Escape",
+   "ar": "هروب الظل",
+   "context": "main menu title text (the logo PNGs are separate)",
+   "nativeReviewNote": "needs native review: An idafa ('the shadow's escape') reads like a title but the meaning is loose; the alternative says what the player does.",
+   "arAlt": "الهروب من الظل",
+   "arTrust": "medium",
+   "arIssue": "An idafa ('the shadow's escape') reads like a title but the meaning is loose; the alternative says what the player does.",
+   "distrustRank": 6
+  },
+  {
+   "key": "title.game.alt",
+   "en": "Shadow Escape",
+   "ar": "الهروب من الظل",
+   "context": "alternative title",
+   "nativeReviewNote": "needs native review: 'Escape from the shadow' is clearer but longer.",
+   "arAlt": "هروب الظل",
+   "arTrust": "medium",
+   "arIssue": "'Escape from the shadow' is clearer but longer."
+  },
+  {
+   "key": "menu.continue",
+   "en": "Continue",
+   "ar": "متابعة",
+   "context": "main menu button",
+   "nativeReviewNote": "needs native review",
+   "arAlt": "أكمل اللعب",
+   "arTrust": "high"
+  },
+  {
+   "key": "menu.new",
+   "en": "New Game",
+   "ar": "لعبة جديدة",
+   "context": "main menu button",
+   "nativeReviewNote": "needs native review",
+   "arAlt": "ابدأ لعبة جديدة",
+   "arTrust": "high"
+  },
+  {
+   "key": "menu.settings",
+   "en": "Settings",
+   "ar": "الإعدادات",
+   "context": "main menu / pause button",
+   "nativeReviewNote": "needs native review",
+   "arAlt": "الضبط",
+   "arTrust": "high"
+  },
+  {
+   "key": "menu.quit",
+   "en": "Quit",
+   "ar": "خروج",
+   "context": "main menu button",
+   "nativeReviewNote": "needs native review",
+   "arAlt": "إنهاء",
+   "arTrust": "high"
+  },
+  {
+   "key": "pause.title",
+   "en": "Paused",
+   "ar": "إيقاف مؤقت",
+   "context": "pause panel title",
+   "nativeReviewNote": "needs native review: 'متوقف مؤقتاً' is an adjective for a thing that is stopped, not a panel title. (The current text is already my second wording; the first wording is kept as the alternative.)",
+   "arAlt": "متوقف مؤقتاً",
+   "arTrust": "low",
+   "arIssue": "'متوقف مؤقتاً' is an adjective for a thing that is stopped, not a panel title. (The current text is already my second wording; the first wording is kept as the alternative.)",
+   "distrustRank": 2,
+   "arChangedInRound7": {
+    "was": "متوقف مؤقتاً",
+    "why": "see arIssue / numerals decision"
+   }
+  },
+  {
+   "key": "pause.resume",
+   "en": "Resume",
+   "ar": "استئناف",
+   "context": "pause button",
+   "nativeReviewNote": "needs native review",
+   "arAlt": "متابعة اللعب",
+   "arTrust": "high"
+  },
+  {
+   "key": "pause.controls",
+   "en": "Controls",
+   "ar": "أزرار التحكم",
+   "context": "pause button",
+   "nativeReviewNote": "needs native review: 'التحكم' alone is the abstract noun 'control'; a button needs 'the controls'. (The current text is already my second wording; the first wording is kept as the alternative.)",
+   "arAlt": "التحكم",
+   "arTrust": "medium",
+   "arIssue": "'التحكم' alone is the abstract noun 'control'; a button needs 'the controls'. (The current text is already my second wording; the first wording is kept as the alternative.)",
+   "distrustRank": 7,
+   "arChangedInRound7": {
+    "was": "التحكم",
+    "why": "see arIssue / numerals decision"
+   }
+  },
+  {
+   "key": "pause.menu",
+   "en": "Menu",
+   "ar": "القائمة",
+   "context": "pause / defeat / victory button",
+   "nativeReviewNote": "needs native review: On the pause panel the English 'Main menu' is used now, see ui.mainmenu.",
+   "arAlt": "القائمة الرئيسية",
+   "arTrust": "high",
+   "arIssue": "On the pause panel the English 'Main menu' is used now, see ui.mainmenu."
+  },
+  {
+   "key": "defeat.title",
+   "en": "Defeated",
+   "ar": "انتهت المحاولة",
+   "context": "defeat panel title",
+   "nativeReviewNote": "needs native review: 'هُزمت' is a bare past tense: it can read as 'you (f.) were defeated' or 'I was defeated'. The hero is male in the art. (The current text is already my second wording; the first wording is kept as the alternative.)",
+   "arAlt": "هُزمت",
+   "arTrust": "low",
+   "arIssue": "'هُزمت' is a bare past tense: it can read as 'you (f.) were defeated' or 'I was defeated'. The hero is male in the art. (The current text is already my second wording; the first wording is kept as the alternative.)",
+   "distrustRank": 1,
+   "arChangedInRound7": {
+    "was": "هُزمت",
+    "why": "see arIssue / numerals decision"
+   }
+  },
+  {
+   "key": "defeat.retry",
+   "en": "Retry from checkpoint",
+   "ar": "إعادة من نقطة الحفظ",
+   "context": "defeat button",
+   "nativeReviewNote": "needs native review: 'نقطة الحفظ' means a save point; for a checkpoint that restarts a run 'نقطة التفتيش' is the dictionary word but sounds like a border post.",
+   "arAlt": "إعادة المحاولة من نقطة الحفظ",
+   "arTrust": "medium",
+   "arIssue": "'نقطة الحفظ' means a save point; for a checkpoint that restarts a run 'نقطة التفتيش' is the dictionary word but sounds like a border post.",
+   "distrustRank": 10
+  },
+  {
+   "key": "victory.title",
+   "en": "Escaped",
+   "ar": "تمّت النجاة",
+   "context": "victory panel title",
+   "nativeReviewNote": "needs native review: 'نجوت' is first person ('I escaped'); the screen speaks to the player. (The current text is already my second wording; the first wording is kept as the alternative.)",
+   "arAlt": "نجوت",
+   "arTrust": "low",
+   "arIssue": "'نجوت' is first person ('I escaped'); the screen speaks to the player. (The current text is already my second wording; the first wording is kept as the alternative.)",
+   "distrustRank": 3,
+   "arChangedInRound7": {
+    "was": "نجوت",
+    "why": "see arIssue / numerals decision"
+   }
+  },
+  {
+   "key": "victory.again",
+   "en": "Play again",
+   "ar": "العب مجدداً",
+   "context": "victory button",
+   "nativeReviewNote": "needs native review: Imperative masculine singular; an infinitive is neutral.",
+   "arAlt": "إعادة اللعب",
+   "arTrust": "medium",
+   "arIssue": "Imperative masculine singular; an infinitive is neutral.",
+   "distrustRank": 8
+  },
+  {
+   "key": "settings.title",
+   "en": "Settings",
+   "ar": "الإعدادات",
+   "context": "settings panel title",
+   "nativeReviewNote": "needs native review",
+   "arAlt": "الضبط",
+   "arTrust": "high"
+  },
+  {
+   "key": "settings.language",
+   "en": "Language: English",
+   "ar": "اللغة: العربية",
+   "context": "settings row",
+   "nativeReviewNote": "needs native review",
+   "arAlt": "",
+   "arTrust": "high"
+  },
+  {
+   "key": "settings.music",
+   "en": "Music: {0}%",
+   "ar": "الموسيقى: {0}%",
+   "context": "settings row",
+   "nativeReviewNote": "needs native review: Digits and percent sign changed to Western 0-9 and % (see numerals).",
+   "arAlt": "مستوى الموسيقى: {0}%",
+   "arTrust": "high",
+   "arIssue": "Digits and percent sign changed to Western 0-9 and % (see numerals).",
+   "arChangedInRound7": {
+    "was": "الموسيقى: {0}٪",
+    "why": "see arIssue / numerals decision"
+   }
+  },
+  {
+   "key": "settings.effects",
+   "en": "Effects: {0}%",
+   "ar": "المؤثرات الصوتية: {0}%",
+   "context": "settings row",
+   "nativeReviewNote": "needs native review: 'المؤثرات' alone could be visual effects. (The current text is already my second wording; the first wording is kept as the alternative.)",
+   "arAlt": "المؤثرات: {0}%",
+   "arTrust": "medium",
+   "arIssue": "'المؤثرات' alone could be visual effects. (The current text is already my second wording; the first wording is kept as the alternative.)",
+   "distrustRank": 9,
+   "arChangedInRound7": {
+    "was": "المؤثرات: {0}٪",
+    "why": "see arIssue / numerals decision"
+   }
+  },
+  {
+   "key": "settings.mute",
+   "en": "Mute: Off",
+   "ar": "كتم الصوت: معطّل",
+   "context": "settings row",
+   "nativeReviewNote": "needs native review: A toggle value 'لا' (no) is odd after 'كتم الصوت'. Changed to 'معطّل' (off) to match 'مفعّل' (on).",
+   "arAlt": "كتم الصوت: لا",
+   "arTrust": "low",
+   "arIssue": "A toggle value 'لا' (no) is odd after 'كتم الصوت'. Changed to 'معطّل' (off) to match 'مفعّل' (on).",
+   "distrustRank": 4,
+   "arChangedInRound7": {
+    "was": "كتم الصوت: لا",
+    "why": "see arIssue / numerals decision"
+   }
+  },
+  {
+   "key": "controls.title",
+   "en": "Controls",
+   "ar": "أزرار التحكم",
+   "context": "controls panel title",
+   "nativeReviewNote": "needs native review: As pause.controls. (The current text is already my second wording; the first wording is kept as the alternative.)",
+   "arAlt": "التحكم",
+   "arTrust": "medium",
+   "arIssue": "As pause.controls. (The current text is already my second wording; the first wording is kept as the alternative.)",
+   "arChangedInRound7": {
+    "was": "التحكم",
+    "why": "see arIssue / numerals decision"
+   }
+  },
+  {
+   "key": "controls.move",
+   "en": "A / D  Move",
+   "ar": "A / D  حركة",
+   "context": "controls row",
+   "nativeReviewNote": "needs native review: Mixed Latin keys and Arabic need a direction mark (see bidiNote).",
+   "arAlt": "A / D  تحريك",
+   "arTrust": "high",
+   "arIssue": "Mixed Latin keys and Arabic need a direction mark (see bidiNote)."
+  },
+  {
+   "key": "controls.run",
+   "en": "Shift  Run",
+   "ar": "Shift  ركض",
+   "context": "controls row",
+   "nativeReviewNote": "needs native review",
+   "arAlt": "Shift  جري",
+   "arTrust": "high"
+  },
+  {
+   "key": "controls.jump",
+   "en": "Space / W  Jump, then Dash",
+   "ar": "Space / W  قفز ثم اندفاع",
+   "context": "controls row",
+   "nativeReviewNote": "needs native review: 'اندفاع' for the air dash is a guess; 'اندفاعة' (one dash) may be nicer.",
+   "arAlt": "Space / W  قفزة ثم اندفاعة",
+   "arTrust": "medium",
+   "arIssue": "'اندفاع' for the air dash is a guess; 'اندفاعة' (one dash) may be nicer."
+  },
+  {
+   "key": "controls.attack",
+   "en": "F  Attack",
+   "ar": "F  هجوم",
+   "context": "controls row",
+   "nativeReviewNote": "needs native review: 'هجوم' is the noun 'attack' (an assault), a button label could be 'ضربة'.",
+   "arAlt": "F  ضربة",
+   "arTrust": "medium",
+   "arIssue": "'هجوم' is the noun 'attack' (an assault), a button label could be 'ضربة'."
+  },
+  {
+   "key": "controls.interact",
+   "en": "E  Interact",
+   "ar": "E  تفاعل",
+   "context": "controls row",
+   "nativeReviewNote": "needs native review: 'تفاعل' is a bit abstract; 'استخدام' is plain.",
+   "arAlt": "E  استخدام",
+   "arTrust": "medium",
+   "arIssue": "'تفاعل' is a bit abstract; 'استخدام' is plain."
+  },
+  {
+   "key": "controls.pause",
+   "en": "Esc  Pause",
+   "ar": "Esc  إيقاف مؤقت",
+   "context": "controls row",
+   "nativeReviewNote": "needs native review: 'إيقاف' alone is 'stop', not 'pause'. (The current text is already my second wording; the first wording is kept as the alternative.)",
+   "arAlt": "Esc  إيقاف",
+   "arTrust": "low",
+   "arIssue": "'إيقاف' alone is 'stop', not 'pause'. (The current text is already my second wording; the first wording is kept as the alternative.)",
+   "distrustRank": 5,
+   "arChangedInRound7": {
+    "was": "Esc  إيقاف",
+    "why": "see arIssue / numerals decision"
+   }
+  },
+  {
+   "key": "level.dungeon",
+   "en": "The Dungeon",
+   "ar": "الزنزانة",
+   "context": "loading card, HUD level name",
+   "nativeReviewNote": "needs native review: 'الزنزانة' is a cell; for a whole level 'الأقبية' (the vaults) or 'السجن السفلي' may fit better.",
+   "arAlt": "السجن السفلي",
+   "arTrust": "medium",
+   "arIssue": "'الزنزانة' is a cell; for a whole level 'الأقبية' (the vaults) or 'السجن السفلي' may fit better."
+  },
+  {
+   "key": "level.courtyard",
+   "en": "The Abandoned Courtyard",
+   "ar": "الساحة المهجورة",
+   "context": "loading card, HUD level name",
+   "nativeReviewNote": "needs native review: Decision: 'الساحة' is used everywhere (the key text used 'الفناء', now fixed).",
+   "arAlt": "الفناء المهجور",
+   "arTrust": "high",
+   "arIssue": "Decision: 'الساحة' is used everywhere (the key text used 'الفناء', now fixed)."
+  },
+  {
+   "key": "level.tower",
+   "en": "The Guardian Tower",
+   "ar": "برج الحارس",
+   "context": "loading card, HUD level name",
+   "nativeReviewNote": "needs native review",
+   "arAlt": "برج الحرّاس",
+   "arTrust": "high"
+  },
+  {
+   "key": "level.number.1",
+   "en": "LEVEL I",
+   "ar": "المرحلة الأولى",
+   "context": "loading card kicker",
+   "nativeReviewNote": "needs native review",
+   "arAlt": "المستوى الأول",
+   "arTrust": "high"
+  },
+  {
+   "key": "level.number.2",
+   "en": "LEVEL II",
+   "ar": "المرحلة الثانية",
+   "context": "loading card kicker",
+   "nativeReviewNote": "needs native review",
+   "arAlt": "المستوى الثاني",
+   "arTrust": "high"
+  },
+  {
+   "key": "level.number.3",
+   "en": "LEVEL III",
+   "ar": "المرحلة الثالثة",
+   "context": "loading card kicker",
+   "nativeReviewNote": "needs native review",
+   "arAlt": "المستوى الثالث",
+   "arTrust": "high"
+  },
+  {
+   "key": "loading.label",
+   "en": "LOADING",
+   "ar": "جارٍ التحميل",
+   "context": "loading card caption",
+   "nativeReviewNote": "needs native review",
+   "arAlt": "يتم التحميل",
+   "arTrust": "high"
+  },
+  {
+   "key": "boss.name",
+   "en": "Castle Guardian",
+   "ar": "حارس القلعة",
+   "context": "boss bar name",
+   "nativeReviewNote": "needs native review",
+   "arAlt": "حارس القلعة الأعظم",
+   "arTrust": "high"
+  },
+  {
+   "key": "boss.name.short",
+   "en": "Guardian",
+   "ar": "الحارس",
+   "context": "boss intro title",
+   "nativeReviewNote": "needs native review",
+   "arAlt": "",
+   "arTrust": "high"
+  },
+  {
+   "key": "hud.key.dungeon",
+   "en": "Dungeon Key",
+   "ar": "مفتاح الزنزانة",
+   "context": "key tooltip",
+   "nativeReviewNote": "needs native review",
+   "arAlt": "مفتاح الأقبية",
+   "arTrust": "high"
+  },
+  {
+   "key": "hud.key.courtyard",
+   "en": "Courtyard Key",
+   "ar": "مفتاح الساحة",
+   "context": "key tooltip",
+   "nativeReviewNote": "needs native review: Changed from 'مفتاح الفناء' to 'مفتاح الساحة' so that it agrees with the level name.",
+   "arAlt": "مفتاح الفناء",
+   "arTrust": "high",
+   "arIssue": "Changed from 'مفتاح الفناء' to 'مفتاح الساحة' so that it agrees with the level name.",
+   "arChangedInRound7": {
+    "was": "مفتاح الفناء",
+    "why": "see arIssue / numerals decision"
+   }
+  },
+  {
+   "key": "hud.key.tower",
+   "en": "Tower Seal",
+   "ar": "ختم البرج",
+   "context": "seal tooltip",
+   "nativeReviewNote": "needs native review",
+   "arAlt": "الختم الملكي",
+   "arTrust": "high"
+  },
+  {
+   "key": "hud.heart.full",
+   "en": "Heart full",
+   "ar": "قلب ممتلئ",
+   "context": "accessibility label",
+   "nativeReviewNote": "needs native review",
+   "arAlt": "قلب كامل",
+   "arTrust": "high"
+  },
+  {
+   "key": "hud.heart.pulse",
+   "en": "Heart pulsing",
+   "ar": "قلب نابض",
+   "context": "accessibility label",
+   "nativeReviewNote": "needs native review",
+   "arAlt": "قلب يخفق",
+   "arTrust": "high"
+  },
+  {
+   "key": "hud.heart.empty",
+   "en": "Heart empty",
+   "ar": "قلب فارغ",
+   "context": "accessibility label",
+   "nativeReviewNote": "needs native review",
+   "arAlt": "قلب خالٍ",
+   "arTrust": "high"
+  },
+  {
+   "key": "hud.coins",
+   "en": "x {0}",
+   "ar": "‎× {0}",
+   "context": "coin counter",
+   "nativeReviewNote": "needs native review: The multiplication sign and the number must stay in one left-to-right run; a left-to-right mark is added in front.",
+   "arAlt": "{0} ×",
+   "arTrust": "medium",
+   "arIssue": "The multiplication sign and the number must stay in one left-to-right run; a left-to-right mark is added in front.",
+   "arChangedInRound7": {
+    "was": "{0} ×",
+    "why": "see arIssue / numerals decision"
+   }
+  },
+  {
+   "key": "msg.door.notyet",
+   "en": "The door will not open yet.",
+   "ar": "لن ينفتح الباب بعد.",
+   "arAlt": "الباب لا يزال مغلقاً.",
+   "arTrust": "medium",
+   "context": "message when the player presses E at a door that needs something",
+   "nativeReviewNote": "needs native review: DRAFT, new in Round 7 - 'لن ينفتح' (will not open by itself) is natural; 'لا يزال مغلقاً' is the plainer state.",
+   "arIssue": "'لن ينفتح' (will not open by itself) is natural; 'لا يزال مغلقاً' is the plainer state.",
+   "isNew": true
+  },
+  {
+   "key": "msg.key.dungeon",
+   "en": "You need the Dungeon Key.",
+   "ar": "تحتاج إلى مفتاح الزنزانة.",
+   "arAlt": "مفتاح الزنزانة مطلوب.",
+   "arTrust": "high",
+   "context": "locked gate, level 1",
+   "nativeReviewNote": "needs native review: DRAFT, new in Round 7 - Addresses a male player; the second wording is neutral.",
+   "arIssue": "Addresses a male player; the second wording is neutral.",
+   "isNew": true
+  },
+  {
+   "key": "msg.key.courtyard",
+   "en": "You need the Courtyard Key.",
+   "ar": "تحتاج إلى مفتاح الساحة.",
+   "arAlt": "مفتاح الساحة مطلوب.",
+   "arTrust": "high",
+   "context": "locked gate, level 2",
+   "nativeReviewNote": "needs native review: DRAFT, new in Round 7 - As above, 'الساحة' agrees with the level name.",
+   "arIssue": "As above, 'الساحة' agrees with the level name.",
+   "isNew": true
+  },
+  {
+   "key": "msg.boss.needs",
+   "en": "Seal, both keys and the Guardian's defeat are needed.",
+   "ar": "تحتاج إلى الختم والمفتاحين وهزيمة الحارس.",
+   "arAlt": "يجب جمع الختم والمفتاحين وهزيمة الحارس.",
+   "arTrust": "medium",
+   "context": "final door, tower",
+   "nativeReviewNote": "needs native review: DRAFT, new in Round 7 - A list of three nouns after 'إلى' is long; the second wording is a plain instruction.",
+   "arIssue": "A list of three nouns after 'إلى' is long; the second wording is a plain instruction.",
+   "isNew": true
+  },
+  {
+   "key": "msg.bars.open",
+   "en": "The bars are open.",
+   "ar": "فُتحت القضبان.",
+   "arAlt": "انفتحت البوابة الحديدية.",
+   "arTrust": "low",
+   "context": "after the Courtyard lever is pulled",
+   "nativeReviewNote": "needs native review: DRAFT, new in Round 7 - 'القضبان' (the bars) with a passive verb is literal; 'the iron gate opened' is how a speaker would say it.",
+   "arIssue": "'القضبان' (the bars) with a passive verb is literal; 'the iron gate opened' is how a speaker would say it.",
+   "isNew": true
+  },
+  {
+   "key": "ui.back",
+   "en": "Back",
+   "ar": "رجوع",
+   "arAlt": "عودة",
+   "arTrust": "high",
+   "context": "button in settings and controls",
+   "nativeReviewNote": "needs native review: DRAFT, new in Round 7",
+   "arIssue": "",
+   "isNew": true
+  },
+  {
+   "key": "ui.mainmenu",
+   "en": "Main menu",
+   "ar": "القائمة الرئيسية",
+   "arAlt": "الرئيسية",
+   "arTrust": "high",
+   "context": "pause and defeat button",
+   "nativeReviewNote": "needs native review: DRAFT, new in Round 7",
+   "arIssue": "",
+   "isNew": true
+  },
+  {
+   "key": "settings.mute.on",
+   "en": "Mute: On",
+   "ar": "كتم الصوت: مفعّل",
+   "arAlt": "كتم الصوت: نعم",
+   "arTrust": "medium",
+   "context": "settings row, the on value of settings.mute",
+   "nativeReviewNote": "needs native review: DRAFT, new in Round 7 - Pairs with 'معطّل'.",
+   "arIssue": "Pairs with 'معطّل'.",
+   "isNew": true
+  },
+  {
+   "key": "settings.master",
+   "en": "Master: {0}%",
+   "ar": "الصوت العام: {0}%",
+   "arAlt": "مستوى الصوت: {0}%",
+   "arTrust": "medium",
+   "context": "settings row, master volume",
+   "nativeReviewNote": "needs native review: DRAFT, new in Round 7 - 'الصوت العام' is the master bus; 'مستوى الصوت' is the common word for volume.",
+   "arIssue": "'الصوت العام' is the master bus; 'مستوى الصوت' is the common word for volume.",
+   "isNew": true
+  },
+  {
+   "key": "victory.escaped",
+   "en": "You escaped the castle.",
+   "ar": "لقد هربت من القلعة.",
+   "arAlt": "نجوت من القلعة.",
+   "arTrust": "medium",
+   "context": "victory screen sentence",
+   "nativeReviewNote": "needs native review: DRAFT, new in Round 7 - 'هربت' (fled) is the closest to 'escaped'; 'نجوت' (survived) changes the tone. Both are masculine or feminine without vowel marks.",
+   "arIssue": "'هربت' (fled) is the closest to 'escaped'; 'نجوت' (survived) changes the tone. Both are masculine or feminine without vowel marks.",
+   "isNew": true
+  },
+  {
+   "key": "ui.pressEnter",
+   "en": "Press Enter to continue",
+   "ar": "اضغط ‎Enter‎ للمتابعة",
+   "arAlt": "اضغط على زر الإدخال للمتابعة",
+   "arTrust": "medium",
+   "context": "prompt on story and victory screens",
+   "nativeReviewNote": "needs native review: DRAFT, new in Round 7 - The Latin key name is wrapped in left-to-right marks; if your Arabic shaping already isolates Latin runs you can remove them.",
+   "arIssue": "The Latin key name is wrapped in left-to-right marks; if your Arabic shaping already isolates Latin runs you can remove them.",
+   "isNew": true
+  }
+ ],
+ "version": 2
+}
